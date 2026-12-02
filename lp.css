@@ -1,0 +1,69 @@
+:root { --ink: #222831; --sub: #5f6873; --line: #d9dde2; --bg: #fbfbf9; --panel: #f1f2ef; --navy: #1b2433; --link: #2e63b8; }
+@media (prefers-color-scheme: dark) {
+  :root { --ink: #e6e9ed; --sub: #a0a8b2; --line: #333b47; --bg: #15191f; --panel: #1c2129; --link: #7fa8ec; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); line-height: 1.8; font-size: 16px;
+  font-family: "Hiragino Sans", "Yu Gothic UI", "Meiryo", system-ui, sans-serif; }
+a { color: var(--link); }
+img { max-width: 100%; height: auto; display: block; }
+code { font-family: Consolas, "Cascadia Mono", monospace; }
+.wrap { max-width: 1600px; margin: 0 auto; padding: 0 clamp(18px, 4vw, 48px); }
+
+/* 上のバー */
+.bar { background: var(--navy); color: #fff; }
+.bar .wrap { display: flex; align-items: center; justify-content: space-between; height: 52px; }
+.bar a { color: #fff; text-decoration: none; }
+.name { display: flex; align-items: center; gap: 8px; font-weight: bold; font-size: 17px; }
+.name img { image-rendering: pixelated; }
+.bar nav a { margin-left: 20px; font-size: 14px; opacity: .85; }
+.bar nav a:hover { opacity: 1; text-decoration: underline; }
+@media (max-width: 520px) { .bar nav a:nth-child(-n+2) { display: none; } }
+
+/* 写真を横いっぱいに */
+.hero { position: relative; background: #000; }
+.hero img { width: 100%; height: min(72vh, 680px); min-height: 300px; object-fit: cover; }
+.hero-text { position: absolute; left: 0; right: 0; bottom: 0; color: #fff; padding: 80px 0 28px;
+  background: linear-gradient(to top, rgba(0,0,0,.72), rgba(0,0,0,0)); }
+.hero h1 { font-size: clamp(32px, 5vw, 56px); margin: 0 0 6px; line-height: 1.2; }
+.hero .intro { margin: 0; max-width: 46em; font-size: clamp(15px, 1.4vw, 18px); text-shadow: 0 1px 3px rgba(0,0,0,.5); }
+.credit { position: absolute; right: 10px; top: 8px; margin: 0; font-size: 12px; color: rgba(255,255,255,.8);
+  text-shadow: 0 1px 2px rgba(0,0,0,.7); }
+
+/* 本文：広い画面は 左に情報・右に本文 */
+.layout { padding-top: 32px; }
+@media (min-width: 960px) {
+  .layout { display: grid; grid-template-columns: 400px 1fr; gap: 48px; align-items: start; }
+  .side { position: sticky; top: 20px; }
+}
+.side .links { margin: 10px 0 0; font-size: 14px; }
+
+h2 { font-size: 21px; margin: 40px 0 8px; padding-bottom: 4px; border-bottom: 2px solid var(--line); }
+@media (min-width: 960px) { .body > h2:first-child { margin-top: 0; } }
+.note { color: var(--sub); font-size: 14px; }
+.body p, .body li { max-width: 52em; }
+
+.info { border-collapse: collapse; width: 100%; background: var(--panel); }
+.info th, .info td { border: 1px solid var(--line); padding: 8px 12px; text-align: left; vertical-align: top; }
+.info th { width: 6.5em; font-weight: normal; color: var(--sub); white-space: nowrap; }
+.info code { font-size: 17px; font-weight: bold; }
+.info button { margin-left: 4px; font: inherit; font-size: 13px; padding: 1px 10px; cursor: pointer;
+  border: 1px solid var(--line); border-radius: 4px; background: var(--bg); color: var(--ink); }
+@media (max-width: 520px) { .info th, .info td { padding: 6px 8px; } .info th { width: auto; } }
+
+figure { margin: 0; }
+figcaption { font-size: 13px; color: var(--sub); margin-top: 4px; }
+.photos { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 24px 0 4px; }
+.photos img { border-radius: 4px; width: 100%; }
+@media (max-width: 520px) { .photos { grid-template-columns: 1fr; } }
+
+/* 入り方とツールの話は、広ければ横に並べる */
+@media (min-width: 1200px) {
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+}
+
+ol, ul { padding-left: 1.4em; }
+li { margin: 4px 0; }
+
+footer { margin-top: 64px; border-top: 1px solid var(--line); padding: 18px 0 32px; font-size: 13px; color: var(--sub); }
+footer p { margin: 6px 0 0; }

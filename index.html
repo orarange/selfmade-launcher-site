@@ -3,73 +3,116 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Selfmade Tool Server Launcher</title>
-<link rel="stylesheet" href="style.css">
+<title>JisaCraft（自作ツールサーバー）</title>
+<meta name="description" content="自分で作った mod だけ使っていい Minecraft Java 版のサーバーです。アドレスは play.jisacraft.org。">
+<meta property="og:title" content="JisaCraft（自作ツールサーバー）">
+<meta property="og:description" content="自分で作った mod だけ使っていい Minecraft Java 版のサーバー">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jisacraft.org/">
+<meta property="og:image" content="https://jisacraft.org/shots/castle-outside.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icons/icon-64.png" type="image/png">
+<link rel="stylesheet" href="lp.css">
 </head>
 <body>
-<main>
-  <h1>Selfmade Tool Server Launcher</h1>
-  <p class="lead">自作ツールサーバーのランチャー / A launcher for a small Minecraft community server</p>
-  <nav><a href="#ja">日本語</a> · <a href="#en">English</a> · <a href="privacy.html">プライバシー / Privacy</a></nav>
+<header class="bar">
+  <div class="wrap">
+    <a class="name" href="./"><img src="icons/icon-64.png" width="24" height="24" alt="">JisaCraft</a>
+    <nav>
+      <a href="#join">入り方</a>
+      <a href="#rules">ルール</a>
+      <a href="https://portal.jisacraft.org/">ポータル</a>
+      <a href="launcher.html">ランチャー</a>
+    </nav>
+  </div>
+</header>
 
-  <section id="ja">
-    <h2>これは何？</h2>
-    <p>「自作ツールサーバー」は、自分で作った mod（ツール）だけを使ってよい、小さな非営利の Minecraft: Java Edition コミュニティサーバー（NeoForge 1.21.1）です。作ったツールはスタッフが確認してから承認します。</p>
-    <p>このランチャーは、そのサーバーで遊ぶためのものです。</p>
+<section class="hero">
+  <img src="shots/castle-outside.jpg" width="1280" height="720" alt="雪原に建つスポーンのお城。城壁の中に町がある">
+  <div class="hero-text">
+    <div class="wrap">
+      <h1>JisaCraft</h1>
+      <p class="intro">自分で作った mod（このサーバーでは「ツール」と呼んでます）だけ使っていい、Minecraft Java 版のサーバーです。<br>正式名は「自作ツールサーバー」。身内と、その知り合いくらいの人数でやってます。</p>
+    </div>
+  </div>
+  <p class="credit">スポーンのお城（サーバーのドローンプラグインで撮影）</p>
+</section>
+
+<div class="wrap layout">
+  <aside class="side">
+    <table class="info">
+      <tr><th>アドレス</th><td><code id="addr">play.jisacraft.org</code> <button type="button" id="copy">コピー</button></td></tr>
+      <tr><th>バージョン</th><td>Java 版 1.21.11（NeoForge）</td></tr>
+      <tr><th>必要なもの</th><td>Java 版を買った Microsoft アカウント、Windows の PC、<a href="launcher.html">専用ランチャー</a></td></tr>
+      <tr><th>お金</th><td>無料。課金はなし</td></tr>
+    </table>
+    <p class="links"><a href="https://portal.jisacraft.org/">ポータルを開く</a> ・ <a href="https://github.com/orarange/selfmade-launcher-site/releases/latest">ランチャーをダウンロード</a></p>
+  </aside>
+
+  <main class="body">
+    <h2 id="about">どんなサーバー？</h2>
+    <p>ワールドは1つだけ。スポーンにお城と城下町があって、そこから外は普通のサバイバルです。</p>
+    <p>コインを貯めて土地を買うと、そこは自分の場所になって、ほかの人は壊したり開けたりできなくなります。チェストショップで売り買いしたり、クエストやイベントでコインを稼いだりもできます。</p>
+    <p>このサーバーで変わってるのは mod のルールで、使えるのは<strong>自分で作って、運営の審査を通ったもの</strong>だけです。ミニマップでも建築の補助でも、自分で作ったならOK。作者が許可すれば、ほかの人もそのツールを使えます。mod を作ったことがない人も歓迎です。作り方は Discord で聞いてください。</p>
+
+    <div class="photos">
+      <figure>
+        <img src="shots/castle-inside.jpg" width="1280" height="720" loading="lazy" alt="お城の中庭と町並みを上から見たところ">
+        <figcaption>お城の中。奥は凍った湖</figcaption>
+      </figure>
+      <figure>
+        <img src="shots/castle-garden.jpg" width="1280" height="720" loading="lazy" alt="城壁に囲まれた中庭と家">
+        <figcaption>中庭</figcaption>
+      </figure>
+    </div>
+
+    <div class="cols">
+      <section>
+        <h2 id="join">入り方</h2>
+        <ol>
+          <li>Discord に入る（招待は運営か、もう入ってる人から）</li>
+          <li><a href="https://portal.jisacraft.org/">ポータル</a>に Discord でログインして、Minecraft のアカウントと連携する</li>
+          <li><a href="https://github.com/orarange/selfmade-launcher-site/releases/latest">ランチャー</a>を入れて、Microsoft アカウントでログインする</li>
+          <li>ランチャーの「遊ぶ」を押すと、Minecraft と mod がそろって、そのままサーバーに入れます</li>
+        </ol>
+        <p class="note">普通の Minecraft ランチャーからは入れません。買っていないアカウントも入れません（サーバーが Mojang の認証で確かめています）。</p>
+      </section>
+
+      <section>
+        <h2 id="tools">ツール（mod）を出したいとき</h2>
+        <p>NeoForge 1.21.11 用に作って GitHub に置いたら、ポータルから申請します。運営（と運営の AI）がソースを読んで、問題なければこっちでビルドして、承認済みの一覧に載せます。載ったらランチャーが勝手に入れてくれます。ソースを公開したくない場合は、運営にだけ見せる形でも大丈夫です。</p>
+      </section>
+    </div>
+
+    <h2 id="rules">ルール（だいじなとこだけ）</h2>
     <ul>
-      <li>公式の配布元から Minecraft と NeoForge を入れます</li>
-      <li>承認されたツールだけを、SHA-256 で確かめてから mods フォルダに入れます</li>
-      <li>ゲームを起動して、そのままサーバーに入ります</li>
+      <li>承認されてないツールは使わない</li>
+      <li>他人のツールを自分が作ったことにしない。配るなら無料で</li>
+      <li>ゲーム内のアイテム・コイン・土地を現実のお金で売り買いしない</li>
+      <li>バグや抜け穴を見つけたら、使わずに教えてください</li>
     </ul>
+    <p class="note">全文は Discord にあります。</p>
+  </main>
+</div>
 
-    <h2>ダウンロード</h2>
-    <p><a href="https://github.com/orarange/selfmade-launcher-site/releases/latest">いちばん新しいランチャー（GitHub Releases）</a>から、<code>Selfmade_Launcher_&lt;版&gt;_x64-setup.exe</code>（Windows 64bit）を落として実行します。前の版の上から入れれば、設定はそのまま引き継がれます。</p>
-    <p>それぞれの版のページに、ファイルの SHA-256 を書いています。PowerShell の <code>Get-FileHash</code> で確かめられます。</p>
+<footer>
+  <div class="wrap">
+    <a href="launcher.html">ランチャーについて / About the launcher</a> ・ <a href="privacy.html">プライバシー / Privacy</a> ・ <a href="https://github.com/orarange/selfmade-launcher-site/issues">連絡先</a>
+    <p>Mojang Studios・Microsoft とは関係ありません。Minecraft は Mojang Studios の商標です。</p>
+  </div>
+</footer>
 
-    <h2>Microsoft アカウントのログイン</h2>
-    <p>サーバーは online-mode で動いているので、Minecraft: Java Edition を持っている本人の Microsoft アカウントでログインします。</p>
-    <ul>
-      <li>ログインは Microsoft のデバイスコード方式です。パスワードは Microsoft のページに直接入れるので、ランチャーには入りません</li>
-      <li>Minecraft のサービスから受け取るのは、プロフィール（名前と UUID）と、ゲームの起動に使うトークンだけです</li>
-      <li>次から自動でログインするための更新トークンは、その PC の中だけに、Windows の DPAPI で暗号化して保存します</li>
-      <li>トークンやアカウントの情報を、ほかの人やサービスに送ることはありません</li>
-    </ul>
-
-    <h2>そのほか</h2>
-    <p>無料です。広告も課金もありません。使うのはコミュニティのメンバー（100人未満）だけです。</p>
-  </section>
-
-  <section id="en">
-    <h2>What is this?</h2>
-    <p>"Selfmade Tool Server" is a small, non-commercial Minecraft: Java Edition community server (NeoForge 1.21.1). Players may only use client mods ("tools") that they built themselves. Our staff review each tool before approving it.</p>
-    <p>This launcher is used to play on that server.</p>
-    <ul>
-      <li>Installs Minecraft and NeoForge from the official distribution sources</li>
-      <li>Puts only approved tools into the mods folder, after checking each one's SHA-256 hash</li>
-      <li>Launches the game and joins the server directly</li>
-    </ul>
-
-    <h2>Download</h2>
-    <p>Get <code>Selfmade_Launcher_&lt;version&gt;_x64-setup.exe</code> (Windows 64-bit) from the <a href="https://github.com/orarange/selfmade-launcher-site/releases/latest">latest release on GitHub</a> and run it. Installing over an older version keeps your settings.</p>
-    <p>Each release page lists the file's SHA-256 hash, which you can check with PowerShell's <code>Get-FileHash</code>.</p>
-
-    <h2>Microsoft account sign-in</h2>
-    <p>The server runs in online mode. Players sign in with their own Microsoft account that owns Minecraft: Java Edition.</p>
-    <ul>
-      <li>Sign-in uses the Microsoft identity platform device code flow. The password is entered on Microsoft's own page and never reaches the launcher</li>
-      <li>From Minecraft services we only get the player profile (name and UUID) and the access token needed to launch the game</li>
-      <li>The refresh token is stored only on the user's PC, encrypted with Windows DPAPI</li>
-      <li>We never send tokens or account data to any third party</li>
-    </ul>
-
-    <h2>Other</h2>
-    <p>Free of charge, with no ads and no payments. It is used only by members of our community (fewer than 100 people).</p>
-  </section>
-
-  <footer>
-    <p>お問い合わせ / Contact: <a href="https://github.com/orarange/selfmade-launcher-site/issues">GitHub Issues</a></p>
-    <p>This project is not affiliated with Mojang Studios or Microsoft. Minecraft is a trademark of Mojang Studios.</p>
-  </footer>
-</main>
+<script>
+  document.getElementById("copy").addEventListener("click", async (e) => {
+    const b = e.currentTarget;
+    try {
+      await navigator.clipboard.writeText(document.getElementById("addr").textContent);
+      b.textContent = "コピーしました";
+    } catch {
+      b.textContent = "コピーできません";
+    }
+    setTimeout(() => (b.textContent = "コピー"), 1500);
+  });
+</script>
 </body>
 </html>

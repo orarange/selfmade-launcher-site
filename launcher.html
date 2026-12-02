@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Selfmade Tool Server Launcher</title>
+<link rel="icon" href="icons/icon-64.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Selfmade Tool Server Launcher</h1>
+  <p class="lead">自作ツールサーバーのランチャー / A launcher for a small Minecraft community server</p>
+  <nav><a href="index.html">← 自作ツールサーバー</a> · <a href="#ja">日本語</a> · <a href="#en">English</a> · <a href="privacy.html">プライバシー / Privacy</a></nav>
+
+  <section id="ja">
+    <h2>これは何？</h2>
+    <p>「自作ツールサーバー」は、自分で作った mod（ツール）だけを使ってよい、小さな非営利の Minecraft: Java Edition コミュニティサーバー（NeoForge 1.21.11）です。作ったツールはスタッフが確認してから承認します。</p>
+    <p>このランチャーは、そのサーバーで遊ぶためのものです。</p>
+    <ul>
+      <li>公式の配布元から Minecraft と NeoForge を入れます</li>
+      <li>承認されたツールだけを、SHA-256 で確かめてから mods フォルダに入れます</li>
+      <li>ゲームを起動して、そのままサーバーに入ります</li>
+    </ul>
+
+    <h2>ダウンロード</h2>
+    <p><a href="https://github.com/orarange/selfmade-launcher-site/releases/latest">いちばん新しいランチャー（GitHub Releases）</a>から、<code>Selfmade_Launcher_&lt;版&gt;_x64-setup.exe</code>（Windows 64bit）を落として実行します。前の版の上から入れれば、設定はそのまま引き継がれます。</p>
+    <p>それぞれの版のページに、ファイルの SHA-256 を書いています。PowerShell の <code>Get-FileHash</code> で確かめられます。</p>
+
+    <h2>Microsoft アカウントのログイン</h2>
+    <p>サーバーは online-mode で動いているので、Minecraft: Java Edition を持っている本人の Microsoft アカウントでログインします。</p>
+    <ul>
+      <li>ログインは Microsoft のデバイスコード方式です。パスワードは Microsoft のページに直接入れるので、ランチャーには入りません</li>
+      <li>Minecraft のサービスから受け取るのは、プロフィール（名前と UUID）と、ゲームの起動に使うトークンだけです</li>
+      <li>次から自動でログインするための更新トークンは、その PC の中だけに、Windows の DPAPI で暗号化して保存します</li>
+      <li>トークンやアカウントの情報を、ほかの人やサービスに送ることはありません</li>
+    </ul>
+
+    <h2>そのほか</h2>
+    <p>無料です。広告も課金もありません。使うのはコミュニティのメンバー（100人未満）だけです。</p>
+  </section>
+
+  <section id="en">
+    <h2>What is this?</h2>
+    <p>"Selfmade Tool Server" is a small, non-commercial Minecraft: Java Edition community server (NeoForge 1.21.11). Players may only use client mods ("tools") that they built themselves. Our staff review each tool before approving it.</p>
+    <p>This launcher is used to play on that server.</p>
+    <ul>
+      <li>Installs Minecraft and NeoForge from the official distribution sources</li>
+      <li>Puts only approved tools into the mods folder, after checking each one's SHA-256 hash</li>
+      <li>Launches the game and joins the server directly</li>
+    </ul>
+
+    <h2>Download</h2>
+    <p>Get <code>Selfmade_Launcher_&lt;version&gt;_x64-setup.exe</code> (Windows 64-bit) from the <a href="https://github.com/orarange/selfmade-launcher-site/releases/latest">latest release on GitHub</a> and run it. Installing over an older version keeps your settings.</p>
+    <p>Each release page lists the file's SHA-256 hash, which you can check with PowerShell's <code>Get-FileHash</code>.</p>
+
+    <h2>Microsoft account sign-in</h2>
+    <p>The server runs in online mode. Players sign in with their own Microsoft account that owns Minecraft: Java Edition.</p>
+    <ul>
+      <li>Sign-in uses the Microsoft identity platform device code flow. The password is entered on Microsoft's own page and never reaches the launcher</li>
+      <li>From Minecraft services we only get the player profile (name and UUID) and the access token needed to launch the game</li>
+      <li>The refresh token is stored only on the user's PC, encrypted with Windows DPAPI</li>
+      <li>We never send tokens or account data to any third party</li>
+    </ul>
+
+    <h2>Other</h2>
+    <p>Free of charge, with no ads and no payments. It is used only by members of our community (fewer than 100 people).</p>
+  </section>
+
+  <footer>
+    <p>お問い合わせ / Contact: <a href="https://github.com/orarange/selfmade-launcher-site/issues">GitHub Issues</a></p>
+    <p>This project is not affiliated with Mojang Studios or Microsoft. Minecraft is a trademark of Mojang Studios.</p>
+  </footer>
+</main>
+</body>
+</html>
