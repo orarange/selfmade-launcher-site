@@ -18,7 +18,7 @@ code { font-family: Consolas, "Cascadia Mono", monospace; }
 .name img { image-rendering: pixelated; }
 .bar nav a { margin-left: 20px; font-size: 14px; opacity: .85; }
 .bar nav a:hover { opacity: 1; text-decoration: underline; }
-@media (max-width: 520px) { .bar nav a:nth-child(-n+2) { display: none; } }
+@media (max-width: 560px) { .bar nav a:nth-child(-n+3) { display: none; } }
 
 /* 写真を横いっぱいに */
 .hero { position: relative; background: #000; }
